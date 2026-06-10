@@ -1,0 +1,27 @@
+# Configuració local (conté contrasenyes de BD i correu)
+config/config.php
+
+# Fitxers generats
+private/pdf/
+private/exports/
+
+# Dades d'importació (XMLs de prova i dades reals)
+data/
+
+# Documentació specs originals (PDFs/ODT de referència, no els HTML generats)
+docs/*.pdf
+docs/*.odt
+
+# Composer (PHPMailer s'instal·la via composer install)
+vendor/phpmailer/
+vendor/autoload.php
+vendor/composer/
+
+# Editor i sistema
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
