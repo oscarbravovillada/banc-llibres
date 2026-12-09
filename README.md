@@ -46,7 +46,7 @@ Consulta la documentació completa a la carpeta [`docs/`](docs/):
 ```bash
 # 1. Clonar el repositori
 cd /opt/lampp/htdocs
-git clone https://github.com/oscarbravovillada/BancLLibres.git
+git clone https://github.com/oscarbravovillada/banc-llibres.git
 
 # 2. Crear la base de dades
 sudo /opt/lampp/bin/mysql -u root
